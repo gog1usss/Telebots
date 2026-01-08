@@ -1,7 +1,7 @@
 import telebot
 from telebot import types
 
-bot = telebot.TeleBot("8462444168:AAElVlEU-Lr3vmU7hglHUjknicMyxiHS24I")
+bot = telebot.TeleBot("BOT_TOKEN")
 
 def main_menu():
     markup = types.InlineKeyboardMarkup(row_width=2)
@@ -43,3 +43,4 @@ def menu(call):
 
 
 bot.infinity_polling()
+
